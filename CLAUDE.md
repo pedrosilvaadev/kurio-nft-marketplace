@@ -10,7 +10,7 @@ Read `IMPLEMENTATION_PLAN.md`, `docs/REQUIREMENTS.md`, and `docs/PROGRESS.md` be
 - One owner per file in concurrent tasks. Use isolated worktrees for parallel modifications; orchestrator integrates and verifies sequentially.
 - Do not let reviewer edit production files. Implementers write their slice tests; QA owns milestone suites, shared test infrastructure and evidence, not feature implementation.
 - Only the orchestrator may stage, commit, or push. Never run `git add .`; stage explicit files only. Never amend published commits or force push.
-- Push is explicitly authorized by the user **after successful quality gates** to the user's own origin `pedrosilvaadev/front-test`, directly on `main` (owner decision, ADR-001; trunk-based, no feature branches required). Never push to junglegaming/frontend-challenge or an unknown upstream; if ownership cannot be verified, stop and ask.
+- Push is explicitly authorized by the user **after successful quality gates** to the user's own origin `pedrosilvaadev/kurio-nft-marketplace`, directly on `main` (owner decision, ADR-001; trunk-based, no feature branches required). Never push to junglegaming/frontend-challenge or an unknown upstream; if ownership cannot be verified, stop and ask.
 - No deploy or destructive git operations without separate authorization. Do not disable security checks or alter gate scripts to make a failing slice pass.
 - Respect any additional recruiter AI-use policy. No secrets, personal credentials, or real payment data.
 
