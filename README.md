@@ -1,8 +1,8 @@
-# Kurio — NFT Marketplace (Jungle Gaming frontend challenge)
+# Kurio — NFT Marketplace
 
 An NFT marketplace in React and TypeScript, with a simulated REST API (MSW) and realtime events (Socket.IO).
 
-**Live demo:** https://front-test-gray.vercel.app · **Repository:** https://github.com/pedrosilvaadev/front-test
+**Live demo:** https://front-test-gray.vercel.app · **Repository:** https://github.com/pedrosilvaadev/kurio-nft-marketplace
 
 The whole "API" runs in the browser. There is no backend, but the frontend talks to it exactly as it would talk to a real server:
 
